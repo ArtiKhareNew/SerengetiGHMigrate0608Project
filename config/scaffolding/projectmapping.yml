@@ -1,0 +1,10 @@
+version: "1.0"
+projectName: SerengetiGHMigrate0608Project
+runtimes:
+- runtimeAlias: Cloud Designtime
+  assets:
+  - name: Untitled Workflow
+    type: workflow
+    uid: fl9a1506eddd76432286c08a207ccc3988
+    stepId: a0
+    reference: project.serengetighmigrate0608.integrations:azrepoPackage
